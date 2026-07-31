@@ -2,6 +2,16 @@
 
 PROXAI (PROvenance for eXplainable AI) is a library capable of capturing provenance in a preprocessing pipeline. PROXAI provides a clear and clean interface for capturing provenance, at various levels of granularity, without the need to invoke additional functions. The data scientist simply needs to implement the pipeline and, after executing it, can analyze the corresponding graph using Neo4j.
 
+---
+
+> 📄 **Published Paper**
+>
+> Presented at the [**DEEM 2026**](https://deemworkshop.github.io/) workshop (Data Management for End-to-End Machine Learning), held in conjunction with [**ACM SIGMOD/PODS 2026**](https://2026.sigmod.org/) in Bengaluru, India.
+>
+> 🔗 **[Read the paper on ACM Digital Library](https://dl.acm.org/doi/10.1145/3807899.3808688)**
+
+---
+
 ## Table of Contents
 
 - [Installation](#installation)

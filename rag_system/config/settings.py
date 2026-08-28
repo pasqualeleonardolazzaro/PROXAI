@@ -11,7 +11,7 @@ NEO4J_PASS = os.getenv("NEO4J_PASS", "adminadmin")
 
 # --- Groq LLM Configuration ---
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", MY_KEY)
-LLM_MODEL_NAME = "llama-3.3-70b-versatile"
+LLM_MODEL_NAME = "openai/gpt-oss-120b"
 GEN_MAX_TOKENS = 256
 
 # --- Embedding Models & Parameters ---

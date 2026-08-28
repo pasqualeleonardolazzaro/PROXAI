@@ -1,3 +1,6 @@
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
+
 from LLM.LLM_activities_descriptor import LLM_activities_descriptor
 from LLM.LLM_formatter import LLM_formatter
 from LLM.LLM_activities_used_columns import LLM_activities_used_columns

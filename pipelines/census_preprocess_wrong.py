@@ -12,9 +12,10 @@ def run_pipeline(args,tracker=None) -> None:
     input_path = args.dataset
 
     df = pd.read_csv(input_path, header=0)
+    df = df.sample(frac=0.01)
 
-    if hasattr(args, 'frac') and args.frac != 0.0:
-        df = df.sample(frac=args.frac)
+    #if hasattr(args, 'frac') and args.frac != 0.0:
+    #    df = df.sample(frac=args.frac)
 
     if(tracker is not None):
         # Subscribe datafram
